@@ -1,0 +1,12 @@
+git init
+git add .
+git commit -m "Primeira versão da Batalha Naval Raposas"
+git branch -M main
+git remote add origin https://github.com/SEUUTILIZADOR/batalha-raposas.git
+git push -u origin main
+<section id="points-config" class="hidden">
+    <h3>Tabela de Pontos (ligada ao Google Sheets)</h3>
+    <input id="sheetId" placeholder="Cole aqui o ID da folha Google">
+    <button id="connectSheet">Ligar Folha</button>
+    <div id="scores"></div>
+</section>
