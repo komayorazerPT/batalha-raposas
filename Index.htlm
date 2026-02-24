@@ -1,9 +1,44 @@
-git init
-git add .
-git commit -m "Primeira versão da Batalha Naval Raposas"
-git branch -M main
-git remote add origin https://github.com/SEUUTILIZADOR/batalha-raposas.git
-git push -u origin main
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalha Naval – Raposas de Algés</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="assets/logo.png" class="logo" alt="Raposas de Algés">
+        <h1>Batalha Naval – Raposas de Algés 🦊</h1>
+    </header>
+
+    <section id="setup">
+        <div class="team-settings">
+            <input id="team1Name" placeholder="Nome da Equipa 1">
+            <input id="team2Name" placeholder="Nome da Equipa 2">
+            <textarea id="provocation" placeholder="Mensagem de provocação..."></textarea>
+            <button id="startGame">Iniciar Batalha!</button>
+        </div>
+    </section>
+
+    <section id="battlefield" class="hidden">
+        <div class="team">
+            <h2 id="team1Label"></h2>
+            <canvas id="board1" width="400" height="400"></canvas>
+        </div>
+        <div class="vs-banner">
+            <h3>⚔️ <span id="vsText"></span> ⚔️</h3>
+            <div id="message"></div>
+        </div>
+        <div class="team">
+            <h2 id="team2Label"></h2>
+            <canvas id="board2" width="400" height="400"></canvas>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
 <section id="points-config" class="hidden">
     <h3>Tabela de Pontos (ligada ao Google Sheets)</h3>
     <input id="sheetId" placeholder="Cole aqui o ID da folha Google">
